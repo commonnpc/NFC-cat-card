@@ -11,7 +11,8 @@ This NFC businness card can:
 Making this design, I was thinking about making it with dogs pics, but at the end I choosed cats (bc their the best)
 
 Also, it's really big and it weights 1.44kg, but who does't want a really big card with pictures of cats?
-<img width="699" height="487" alt="Zrzut ekranu 2026-12-17 180527" src="https://github.com/user-attachments/assets/37cc11b7-339a-418b-a805-bdae65183b4e" />
-<img width="450" height="315" alt="Zrzut ekranu 2026-12-17 180541" src="https://github.com/user-attachments/assets/34960d10-ed41-42d1-aaea-7f85e339c25a" />
+<img width="607" height="338" alt="Zrzut ekranu 2026-12-17 193039" src="https://github.com/user-attachments/assets/25b7d85b-a7a1-4cb9-82c3-fc7cb944e14a" />
+<img width="611" height="341" alt="Zrzut ekranu 2026-12-17 193049" src="https://github.com/user-attachments/assets/85a7ddb0-9e60-4f5d-ad04-441ae2e4de13" />
+
 
 
