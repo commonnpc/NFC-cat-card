@@ -1,6 +1,6 @@
 # NFC-cat-card
 An NFC card with picures of cats and cool qr code :)
-It costs 30,68$ to produce.
+It costs 31.54$ to produce.
 
 This NFC businness card can:
 -be used as an identificator
